@@ -1,0 +1,37 @@
+The Evolution of Originality
+Defining Human Creativity in the Age of Generative AI
+(I) The disruption of a comfortable myth :-
+For most of Western intellectual history, creativity was sacred - the mark
+of the truly human, evidence of inner life no mechanism could replicate.
+Generative AI has detonated that myth. When a model produces a poem
+that moves readers or a painting that wins competitions, the question shifts: not
+whether AI can create, but what that reveals about creativity itself.
+(II) Three layers of the creative act :- Imitation, Recombination, Origination.
+Imitation is where every creator begins - absorbing forms, idioms, traditions.
+Recombination is what most original work actually is - placing known elements
+in new configurations.
+Origination is the rarest register - work that ruptures existing categories entirely
+as pictorial space or Beckett. AI excels at imitating, is sophisticated
+at recombination, but genuine origination remains genuinely open.
+(III) What machine do - don't :-
+A large language model is a probability distribution over human expression. It
+interpolates brilliantly within the space of known patterns but cannot
+easily produce something outside the convex hull of its training data. When Wittgen-
+-stein wrote of one cannot speak, thereof one must be silent, he wasn't
+interpolating. He was pointing at a boundary his tradition had never articulated.
+That requires recognising the pattern has limits, and meaning something by breaking it.
+(IV) Three tensions the age of AI forces open :- Intentionality, Novelty, Authorship
+Intentionality: Human creativity is purpose - a choosing subject who meant something
+by their choice. A model has no intending subject behind it, no experience the
+work about.
+Novelty: AI achieves statistical novelty routinely, conceptual novelty - work that opens
+new ways of seeing - is what is actually at stake.
+Authorship: Trained on human culture without consent, AI raises unansw-
+-erable question about who owns emerges from collective human work.
+(V) The evolution of originality:
+This is not the first disruption. Photography forced painting toward
+abstraction, recording technology generated new art forms. Each time,
+technology expanded what could be made automatically, concentrating distin-
+-ctively human value in harder registers. Generative AI follows this pattern-
+not ending human creativity, but demanding we become explicit
+about which aspects of it are irreplaceable.
